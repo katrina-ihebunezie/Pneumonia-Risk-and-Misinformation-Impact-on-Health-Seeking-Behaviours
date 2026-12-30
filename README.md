@@ -1,5 +1,3 @@
-Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
-
 # Predictive Modelling & Agent-Based Simulation of Pneumonia Risk and Misinformation Impact
 
 ## Overview
